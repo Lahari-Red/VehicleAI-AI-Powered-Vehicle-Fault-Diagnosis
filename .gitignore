@@ -1,0 +1,31 @@
+# Python
+backend/venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# Environment
+backend/.env
+.env
+**/.env
+
+# Runtime generated data
+backend/data/uploads/
+backend/data/chroma_db/
+backend/data/processed/
+backend/data/embeddings/
+backend/data/documents.json
+
+# Temporary/debug files
+backend/api.json
+backend/curl
+backend/tree
+
+# Frontend
+frontend/node_modules/
+frontend/.next/
+frontend/.env.local
+
+# OS
+.DS_Store
+Thumbs.db

@@ -1,0 +1,12 @@
+python-dotenv
+python-multipart
+fastapi
+uvicorn
+pymupdf
+python-docx
+langchain
+langchain-text-splitters 
+sentence-transformers
+faiss-cpu
+groq
+chromadb
